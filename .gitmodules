@@ -44,6 +44,9 @@
 [submodule "gamRR"]
 	path = gamRR
 	url = https://github.com/cran/gamRR
+[submodule "medsamplesize"]
+	path = medsamplesize
+	url = https://github.com/cran/medsamplesize
 [submodule "nomogramEx"]
 	path = nomogramEx
 	url = https://github.com/cran/nomogramEx
